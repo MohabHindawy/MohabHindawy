@@ -1,7 +1,9 @@
 <h1 align="center">Hello 👋</h1>
 
 <div align="center">
-  <img src="./nameplate.svg" />
+  <a href="#">
+    <img src="./nameplate.svg" />
+  </a>
 </div>
 
 <h3 align="center">My tech stack:</h3>

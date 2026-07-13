@@ -1,6 +1,10 @@
 <h1 align="center">Hello 👋</h1>
 
-<h2 align="center">I do stuff</h2>
+<div align="center">
+  <img src="./nameplate.svg" />
+</div>
+
+<h3 align="center">My tech stack:</h3>
 
 <div align="center">
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/blender/blender-original.svg" height="53" alt="blender logo"  />

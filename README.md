@@ -2,7 +2,7 @@
 
 <div align="center">
   <a href="#">
-    <img src="./nameplate.svg" />
+    <img src="./assets/banner.svg" />
   </a>
 </div>
 
@@ -35,4 +35,3 @@
 </div>
 
 ###
-
